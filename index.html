@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>من مطبخك لمشروع بيكسب | اعرفي مكسبك الحقيقي من كل صنف</title>
+<meta name="description" content="دليل عملي بالمصري + ٣ أدوات جاهزة لصاحبة مشروع الأكل البيتي: تحسبي التكلفة الكاملة لكل صنف، وتسعّري بالحساب، وتديري طلباتك ومشترياتك بنظام.">
+<meta property="og:title" content="من مطبخك لمشروع بيكسب">
+<meta property="og:description" content="مش كل أوردر بيكسّبك… ممكن تعملي أوردر بـ١٠٠٠ جنيه، وتكتشفي في الآخر إنك خسرانة فيه. دليل عملي + ٣ أدوات جاهزة.">
+<meta property="og:image" content="images/book-cover.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 rx=%2214%22 fill=%22%239E1F4E%22/%3E%3Ccircle cx=%2232%22 cy=%2232%22 r=%2214%22 fill=%22%23F2C94C%22/%3E%3C/svg%3E">
+<!-- بعد الرفع: غيّر og:image لرابط كامل، مثال https://your-domain.com/images/book-cover.jpg -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/*STYLE*/
+:root{--plum:#9E1F4E;--plum-d:#7d173d;--green:#1F7A63;--green-d:#165c4a;--mustard:#F2C94C;--cream:#FDF9F1;--ink:#2A1A26;--muted:#5c4a56;--line:#eadfd0}
+*{box-sizing:border-box}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:'IBM Plex Sans Arabic',Tahoma,sans-serif;font-size:17px;line-height:1.8}
+img{max-width:100%;height:auto;display:block}
+.wrap{max-width:1080px;margin:0 auto;padding:64px 20px}
+.narrow{max-width:760px}
+.band{background:#fff}
+.h1,.h2{font-family:Alexandria,'IBM Plex Sans Arabic',sans-serif;font-weight:800;color:var(--plum);margin:0 0 14px;line-height:1.65}
+.h1{font-size:clamp(30px,5vw,52px);color:var(--ink)}
+.h1 em{font-style:normal;color:var(--plum)}
+.h2{font-size:clamp(25px,3.4vw,38px)}
+.eyebrow{display:inline-block;background:var(--mustard);color:var(--ink);font-weight:700;font-size:14px;padding:4px 14px;border-radius:999px;margin:0 0 14px}
+.lead{font-size:clamp(17px,1.7vw,20px);color:var(--muted);margin:0 0 24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:14px 30px;border-radius:14px;background:var(--green);color:#fff;font-weight:700;font-size:18px;text-decoration:none;text-align:center;line-height:1.4}
+.btn:hover,.btn:focus-visible{background:var(--green-d);color:#fff}
+.btn:focus-visible{outline:3px solid var(--mustard);outline-offset:3px}
+.btn-y{background:var(--mustard);color:var(--ink)}.btn-y:hover,.btn-y:focus-visible{background:#e3b72f;color:var(--ink)}
+.micro{font-size:14px;color:var(--muted);margin:10px 0 0;line-height:1.7}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px}
+.card h3{margin:0 0 6px;font-size:19px;line-height:1.5;color:var(--ink)}
+.card p{margin:0}
+.tag{display:inline-block;font-size:13px;font-weight:700;color:var(--plum);background:#f8e8ee;border-radius:8px;padding:2px 10px;margin-bottom:8px}
+.price-old{color:#8a7682;text-decoration:line-through;font-size:20px}
+.price{font-family:Alexandria,sans-serif;font-weight:800;color:var(--plum);font-size:clamp(40px,6vw,56px);line-height:1.1}
+.hero{display:flex;flex-wrap:wrap;gap:36px;align-items:center}
+.hero-text{flex:999 1 460px;min-width:0}
+.hero-img{flex:1 1 280px;min-width:0;max-width:380px;margin:0 auto}
+.offer-strip{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px 16px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 18px;margin:0 0 18px}
+ul.list{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+ul.list li{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px}
+.math{display:grid;gap:8px;grid-template-columns:repeat(3,minmax(0,1fr));text-align:center}
+.math div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 8px}
+.math b{display:block;font-family:Alexandria,sans-serif;font-size:clamp(22px,4vw,32px)}
+.math .loss{background:var(--plum);border-color:var(--plum);color:#fff}
+.note{font-size:13px;color:var(--muted)}
+.ch{display:flex;gap:14px;align-items:flex-start}
+.ch .n{flex:0 0 40px;height:40px;border-radius:12px;background:var(--plum);color:#fff;font-family:Alexandria,sans-serif;font-weight:800;display:flex;align-items:center;justify-content:center}
+.ch .tool{display:block;font-size:14px;color:var(--green);font-weight:700;margin-top:4px}
+.two{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.yes li::marker{color:var(--green)}.no li::marker{color:var(--plum)}
+.offer{max-width:720px;margin:0 auto;background:#fff;border:3px solid var(--plum);border-radius:26px;padding:clamp(22px,4vw,44px);text-align:center}
+.offer ul{text-align:start;max-width:470px;margin:0 auto 20px;padding-inline-start:22px}
+.steps{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));margin:22px 0 0;padding:0;list-style:none;text-align:start}
+.steps li{background:var(--cream);border-radius:12px;padding:12px 14px;font-size:15px}
+.trust{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));margin-top:22px}
+.trust div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px;font-size:15px}
+.trust b{display:block;color:var(--plum)}
+details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 20px}
+summary{cursor:pointer;font-weight:700;font-size:17px;list-style-position:inside}
+details p{margin:10px 0 0;color:var(--muted)}
+.final{background:var(--plum);color:#fff;text-align:center}
+.final .h2{color:#fff}.final .lead,.final .micro{color:#f6dde7}
+.stick{position:fixed;inset-inline:0;bottom:0;z-index:20;background:#fff;border-top:1px solid var(--line);padding:10px 14px;display:none;align-items:center;justify-content:space-between;gap:12px;box-shadow:0 -6px 20px rgba(42,26,38,.08)}
+.stick .btn{min-height:48px;padding:10px 18px;font-size:16px}
+@media (max-width:700px){.wrap{padding:48px 18px}.stick{display:flex}body{padding-bottom:72px}}
+.timeline{display:grid;gap:14px;counter-reset:c}
+.step{display:grid;grid-template-columns:44px 1fr;gap:14px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px}
+.step .n{width:44px;height:44px;border-radius:12px;background:var(--plum);color:#fff;font-family:Alexandria,sans-serif;font-weight:800;display:flex;align-items:center;justify-content:center}
+.step h3{margin:0 0 4px;font-size:18px;line-height:1.5}.step p{margin:0}
+.phase{font-size:13px;font-weight:700;color:var(--green);margin:18px 0 0}
+.ok{list-style:none;padding:0;margin:0 0 18px;display:grid;gap:10px}
+.ok li{padding-inline-start:30px;position:relative}.ok li::before{content:"";position:absolute;inset-inline-start:0;top:.45em;width:18px;height:18px;border-radius:50%;background:var(--green);-webkit-mask:none}
+.ok li::after{content:"";position:absolute;inset-inline-start:6px;top:.62em;width:5px;height:9px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg)}
+.hl{background:var(--mustard);color:var(--ink);font-weight:700;border-radius:14px;padding:14px 18px;margin:0}
+.pcard{border-top:5px solid var(--plum)}
+.icard{background:var(--cream);border:1px dashed #d9c7b4}
+/*/STYLE*/
+.tools{display:grid;gap:24px}.tool-card{display:grid;grid-template-columns:1fr;background:#fff;border:1px solid var(--line);border-radius:22px;overflow:hidden;box-shadow:0 8px 24px rgba(42,26,38,.07)}.tool-img{background:#f6efe3;display:flex;align-items:center;justify-content:center}.tool-img img{width:100%;height:auto;object-fit:contain}.tool-body{padding:22px 24px 24px;display:flex;flex-direction:column;gap:10px;min-width:0}.fmt{display:flex;flex-wrap:wrap;gap:6px}.fmt span{font-size:12.5px;font-weight:700;color:var(--green-d);background:#eef7f3;border-radius:999px;padding:2px 11px}.fmt .num{color:#fff;background:var(--plum)}.tool-card h3{margin:0;font-family:Alexandria,'IBM Plex Sans Arabic',sans-serif;font-size:clamp(21px,2.4vw,26px);line-height:1.45;color:var(--ink)}.tool-hook{margin:0;font-weight:700;font-size:18px;color:var(--plum)}.tool-pain{margin:0;color:var(--muted);font-size:15.5px}.tool-card ul{margin:0;padding-inline-start:20px;font-size:15.5px;line-height:1.75;display:grid;gap:4px}.tool-card li::marker{color:var(--green)}.tool-link{margin:4px 0 0;font-size:14.5px;background:var(--cream);border-inline-start:4px solid var(--mustard);border-radius:10px;padding:10px 12px;color:var(--ink)}.tool-link b{color:var(--green-d)}.tools-end{margin-top:30px;text-align:center;background:#fff;border:2px solid var(--mustard);border-radius:22px;padding:26px 20px}.tools-end p.big{margin:0 0 16px;font-family:Alexandria,sans-serif;font-weight:700;font-size:clamp(19px,2.2vw,24px);line-height:1.6;color:var(--plum)}@media (min-width:860px){.tool-card{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);align-items:stretch}.tool-img{min-height:330px}.tool-img img{height:100%}.tool-card:nth-child(even) .tool-img{order:2}}
+.price-row{display:flex;align-items:center;gap:14px;margin:0 0 14px}.price-row .thumb{display:none;width:84px;border-radius:8px;box-shadow:0 4px 14px rgba(42,26,38,.15)}.pr{font-size:15px}.pr s{color:#8a7682;font-size:18px}.pr b{font-family:Alexandria,sans-serif;color:var(--plum);font-size:28px}.cta-note{font-size:14px;color:var(--muted);margin:10px 0 0;line-height:1.7}.cd{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:16px 0}.offer .cd{justify-content:center}.cd-lbl{font-weight:700;font-size:15px;color:var(--plum);width:100%}.offer .cd-lbl{text-align:center}.cd-u{background:var(--ink);color:#fff;border-radius:12px;min-width:62px;padding:6px 8px;text-align:center;line-height:1.2}.cd-u b{display:block;font-family:Alexandria,sans-serif;font-size:24px}.cd-u small{font-size:12px;color:#f6dde7}.phases{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));margin:0 0 30px}.phase-card ol{margin:6px 0 0;padding-inline-start:22px;line-height:1.75}.phase-card li::marker{color:var(--plum);font-weight:700}.gal-h{font-family:Alexandria,sans-serif;color:var(--plum);font-size:22px;margin:34px 0 12px}.gallery{display:grid;gap:14px;grid-template-columns:repeat(4,minmax(0,1fr))}.gallery figure{margin:0;background:#fff;border:1px solid var(--line);border-radius:14px;padding:8px}.gallery img{border-radius:8px}.gallery figcaption{font-size:13.5px;line-height:1.6;color:var(--ink);padding:8px 4px 2px;font-weight:500}.stack-h{margin:0 0 8px;font-weight:700;text-align:start;max-width:520px;margin-inline:auto}.offer ul.stack{list-style:none;padding:0;max-width:520px;margin:0 auto 20px;display:grid;gap:8px}.stack li{background:var(--cream);border-radius:12px;padding:10px 14px;display:flex;flex-direction:column}.stack li span{font-size:13.5px;color:var(--muted)}.seller{margin:20px 0 0;font-size:15px;background:#eef7f3;border-radius:12px;padding:12px 14px;color:var(--ink)}.seller a{color:var(--green-d);font-weight:700}.st-txt{display:flex;flex-direction:column;line-height:1.35}.st-txt b{font-size:15px;color:var(--plum)}.st-txt small{font-size:12.5px;color:var(--muted)}@media (max-width:700px){.hero-img{display:none}.price-row .thumb{display:block}.gallery{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:72%;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}.gallery figure{scroll-snap-align:start}.cd-u{min-width:56px}.cd-u b{font-size:21px}}
+html{scroll-behavior:smooth}#buy{scroll-margin-top:16px}
+</style>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1015727197795889');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none" alt=""
+src="https://www.facebook.com/tr?id=1015727197795889&ev=PageView&noscript=1"/></noscript>
+<!-- End Meta Pixel Code -->
+</head>
+<body>
+<!--BODY-->
+<main>
+<header class="wrap hero">
+<div class="hero-text">
+<p class="eyebrow">دليلك العملي لتنظيم وإدارة مشروع الأكل البيتي</p>
+<h1 class="h1"><em style="display:block;margin-bottom:10px">مش كل أوردر بيكسّبك…</em><span style="display:block;font-size:0.72em;line-height:1.55">ممكن تعملي أوردر بـ<mark style="background:#F2C94C;color:#2A1A26;padding:0 10px;border-radius:8px">١٠٠٠ جنيه</mark>،<br>وتكتشفي في الآخر إنك خسرانة فيه!</span></h1>
+<p class="lead">من حساب تكلفة كل منتج وتسعيره صح، لتنظيم طلباتك ومشترياتك وزيادة ربحك.. اتعلمي تديري مشروعك بنظام واضح، بدل ما تفضلي تعتمدي على التخمين والمجهود وبس.</p>
+<p style="margin:0 0 18px;font-weight:500">كتاب عملي بالمصري + ٣ أدوات جاهزة + خطة ٣٠ يوم تساعدك تبدئي تنظمي مشروعك خطوة بخطوة.</p>
+<div class="price-row"><img class="thumb" src="images/book-cover.jpg" width="800" height="960" alt="غلاف كتاب من مطبخك لمشروع بيكسب"><div><div class="pr"><s class="js-offer">٣٩٩ جنيه</s> <b>١٩٩ جنيه</b></div><div class="note js-offer">تخفيض لمدة ٧ أيام<span class="js-endtxt"></span></div></div></div>
+<a class="btn js-buy" href="#buy">اطلبي نسختك الآن</a>
+<p class="cta-note">الدفع InstaPay، والملفات بتوصلك على واتساب في أقل من ١٠ دقايق.</p>
+<div class="cd js-cd" hidden><span class="cd-lbl">العرض بينتهي خلال</span><span class="cd-u"><b class="js-d">0</b><small>يوم</small></span><span class="cd-u"><b class="js-h">00</b><small>ساعة</small></span><span class="cd-u"><b class="js-m">00</b><small>دقيقة</small></span><span class="cd-u"><b class="js-s">00</b><small>ثانية</small></span></div>
+</div>
+<div class="hero-img"><img src="images/book-cover.jpg" width="800" height="960" alt="غلاف كتاب من مطبخك لمشروع بيكسب: دليلك العملي لبدء وإدارة مشروع الأكل البيتي"></div>
+</header>
+
+<section class="band"><div class="wrap">
+<h2 class="h2">الطلبات شغالة.. بس هل إنتِ فعلًا عارفة مشروعك بيكسّبك كام؟</h2>
+<p class="lead">ممكن تكوني بتطبخي كل يوم، وبتستقبلي أوردرات، وبتشتري خامات، وبتسلّمي طلبات.. لكن لما تيجي تبصي على حساباتك، تلاقي أسئلة كتير من غير إجابات واضحة.</p>
+<div class="grid">
+<div class="card"><span class="tag">١</span><h3>بتبيعي.. بس مش عارفة مكسبك الحقيقي</h3><p>الفلوس اللي بتفضل بعد شراء الخامات مش بالضرورة تكون مكسبك.</p></div>
+<div class="card"><span class="tag">٢</span><h3>بتحددي أسعارك بالتخمين</h3><p>ممكن تكوني بتسعّري على أساس أسعار غيرك، من غير ما تحسبي كل التكاليف اللي بتدفعيها.</p></div>
+<div class="card"><span class="tag">٣</span><h3>بتشتغلي كتير.. ومش عارفة إيه اللي يستاهل مجهودك</h3><p>في أصناف بتكسّبك، وأصناف تانية بتستهلك وقتك ومجهودك من غير عائد مناسب.</p></div>
+<div class="card"><span class="tag">٤</span><h3>الطلبات والمشتريات في دماغك</h3><p>تفاصيل كتير، رسايل، مواعيد، خامات، وتحضيرات.. وكل حاجة محتاجة تفتكريها بنفسك.</p></div>
+<div class="card"><span class="tag">٥</span><h3>كل ما الطلبات تزيد.. الضغط يزيد معاها</h3><p>بدل ما المشروع يبقى أكتر تنظيمًا، ممكن تلاقي نفسك بتجري طول اليوم عشان تلحقي الشغل.</p></div>
+</div>
+<p style="margin:22px 0 0;font-weight:700">المشكلة مش بالضرورة إنك مش بتشتغلي كفاية.. ممكن تكوني محتاجة طريقة أوضح لإدارة شغلك.</p>
+</div></section>
+
+<section><div class="wrap">
+<h2 class="h2">الطلبات الكتير مش معناها مكسب أكبر.. لو حسابات مشروعك مش واضحة</h2>
+<p class="lead">في تفاصيل صغيرة ممكن تعدّي من غير ما تاخدي بالك منها، لكنها بتأثر على نتيجة شغلك.</p>
+<div class="two">
+<div style="display:grid;gap:12px">
+<div class="card"><h3>تكلفة ناقصة = تسعير غير دقيق</h3><p>لو حسبتي الخامات ونسيتي باقي التكاليف، ممكن تبيعي بسعر مش بيعكس التكلفة الحقيقية للمنتج.</p></div>
+<div class="card"><h3>كل الأصناف بنفس الاهتمام = مجهود مش في مكانه</h3><p>مش كل صنف بيحقق نفس العائد، ومش كل منتج يستاهل نفس الوقت والمجهود.</p></div>
+<div class="card"><h3>مفيش نظام = أخطاء متكررة</h3><p>نسيان تفاصيل الطلبات، أو شراء خامات زيادة، أو عدم مراجعة الأسعار، كلها أمور ممكن تتكرر لما الشغل يعتمد على الذاكرة بس.</p></div>
+</div>
+<div class="card" style="align-self:start">
+<p style="margin:0 0 14px"><b style="color:var(--plum)">مثال من الكتاب:</b> سهام بتبيع صينية المحشي بـ٣٣٠، وحسبت الخامات ٢٢٠ وقالت «بكسب ١١٠». لما حسبت الغاز ووقتها والعلبة والحاجات الصغيرة، طلعت الصينية بتكلّف ٣٧٥.</p>
+<div class="math"><div>سعر البيع<b>٣٣٠</b></div><div>التكلفة الكاملة<b>٣٧٥</b></div><div class="loss">في كل صينية<b>−٤٥</b></div></div>
+<p class="note" style="margin:12px 0 0">سهام شخصية في الكتاب للشرح، والأرقام افتراضية.</p>
+</div>
+</div>
+<p class="hl" style="margin-top:22px">مش المطلوب تشتغلي ساعات أكتر.. المطلوب تعرفي إزاي تديري الساعات اللي بتشتغليها بشكل أفضل.</p>
+</div></section>
+
+<section class="band"><div class="wrap">
+<h2 class="h2">١١ فصل عملي.. تنقلك من شغل عشوائي لمشروع له نظام</h2>
+<p class="lead">كل فصل بيبني على اللي قبله، وكل فصل خارج بأداة تطبّقيها على مشروعك على طول.</p>
+<div class="phases">
+<div class="card phase-card"><span class="tag">المرحلة ١</span><h3>ابدئي صح وافهمي أرقامك</h3><ol start="1"><li>مشروعك بالأرقام وكسبك في الساعة</li><li>من الفكرة لقرار البدء: السوق والسقف وفلوس البداية ودفعة التجربة</li><li>التكلفة الحقيقية لكل صنف</li><li>التسعير الصح وأثر الخصم واسترداد فلوس البداية</li></ol></div>
+<div class="card phase-card"><span class="tag">المرحلة ٢</span><h3>رتّبي شغلك</h3><ol start="5"><li>مين بيكسّبك ومين بيتعبك من أصنافك</li><li>الطلبات والعملاء والعربون والتوصيل</li><li>المشتريات والإنتاج من غير هالك</li><li>الجودة وسلامة الأكل وثقة عملائك</li></ol></div>
+<div class="card phase-card"><span class="tag">المرحلة ٣</span><h3>وصّلي لعميلات جديدة وكبّري ربحك بنظام</h3><ol start="9"><li>الإطلاق وأول ١٠ عميلات من غير ميزانية إعلانات</li><li>زوّدي ربحك من غير ما تزوّدي تعبك</li><li>الأرباح والخسائر ولوحة أسبوعية وخطة ٣٠ يوم</li></ol></div>
+</div>
+<h3 style="font-family:Alexandria,sans-serif;color:var(--plum);font-size:22px;margin:34px 0 12px">ومعاهم جوه الكتاب:</h3>
+<div class="grid">
+<div class="card icard"><h3>خطة الـ٣٠ يوم بمسارين</h3><p>خريطة تساعدك تبدئي التنفيذ خطوة بخطوة، مسار للمبتدئة ومسار لصاحبة المشروع الشغّال، بدل ما تخلصي القراءة ومتعرفيش تبدئي منين.</p></div>
+<div class="card icard"><h3>مكتبة الرسايل الجاهزة</h3><p>١٣ رسالة جاهزة للنسخ في الردود السريعة، للمواقف المتكررة مع العملاء.</p></div>
+<div class="card icard"><h3>خريطة الأدوات ومواعيدها</h3><p>تعرفي كل أداة تستخدميها إمتى، وتترتبي مهامك اليومية والأسبوعية والشهرية.</p></div>
+</div>
+<p style="margin:22px 0 0"><a class="btn js-buy" href="#buy">اطلبي نسختك الآن</a></p>
+</div></section>
+
+<section id="bonuses"><div class="wrap">
+<p class="eyebrow">وكمان ٣ أدوات جاهزة مع الكتاب</p>
+<h2 class="h2">مش هتاخدي كتاب وبس… هتاخدي أدوات تساعدك تطبّقي</h2>
+<p class="lead">الكتاب بيعلّمك تحسبي وتسعّري وتنظّمي، والتلات أدوات دول بيخلّوا التطبيق أسهل من أول يوم. كل أداة معمولة لحتة بتقابلك في شغلك: الحسبة، والمنيو، والزبونة.</p>
+<div class="tools">
+<article class="tool-card">
+<div class="tool-img"><img src="images/bonus-1-ehsebiha-sah.jpg" width="1100" height="733" alt="صورة أداة احسبيها صح: لابتوب عليه شيت Excel فيه حساب التكلفة ودفتر الطلبات واللوحة الأسبوعية وقايمة المشتريات" loading="lazy" decoding="async"></div>
+<div class="tool-body">
+<div class="fmt"><span class="num">أداة ١</span><span>Excel</span><span>Google Sheets</span><span>بمثال جاهز</span></div>
+<h3>شيت «احسبيها صح»</h3>
+<p class="tool-hook">اكتبي الأرقام، والشيت يحسب.</p>
+<p class="tool-pain">مش محتاجة تبقي محاسبة عشان تعرفي كل صنف بيكلّفك كام ويتباع بكام.</p>
+<ul>
+<li>تكلفة كل صنف من الوصفة وأسعار الخامات، ومحسوب فيها أجرك والغاز والتغليف والمصاريف المشتركة والفاقد.</li>
+<li>سعر بيع مقترح على حسب أرقامك، وتقدري تجرّبي كذا سعر وتقارني بينهم.</li>
+<li>دفتر طلبات بالعربون والمتبقي، وقايمة مشتريات بتطلع من الطلبات المؤكدة، ولوحة أسبوعية تراجعي فيها أرقامك.</li>
+</ul>
+<p class="tool-link"><b>مع الكتاب:</b> بيطبّق حسابات التكلفة والتسعير اللي في الفصلين ٣ و٤، من غير ما تحسبي بإيدك.</p>
+</div>
+</article>
+<article class="tool-card">
+<div class="tool-img"><img src="images/bonus-2-menu-bikasab.jpg" width="1100" height="733" alt="صورة أداة منيو بيكسب: جدول أصناف فيه القرار المناسب لكل صنف وسببه، وورقة فيها القرارات الخمسة" loading="lazy" decoding="async"></div>
+<div class="tool-body">
+<div class="fmt"><span class="num">أداة ٢</span><span>Excel</span><span>PDF للطباعة</span></div>
+<h3>أداة «منيو بيكسب»</h3>
+<p class="tool-hook">مش كل صنف مطلوب بيكسّبك.</p>
+<p class="tool-pain">صنف عليه طلب كتير ممكن يكون واخد وقتك ومجهودك من غير عائد مناسب.</p>
+<ul>
+<li>بتكتبي بيانات أصنافك، والأداة تقيّم كل صنف بهامش ربحه وطلبه في الأسبوع وربحه في ساعة الشغل.</li>
+<li>قرار واحد لكل صنف ومعاه السبب: استمري فيه · راجعي سعره · حسّني طريقة إنتاجه · اختبريه · قللي الاعتماد عليه.</li>
+<li>نسخة PDF للطباعة، لو بتحبي تراجعي أصنافك بالورقة والقلم.</li>
+</ul>
+<p class="tool-link"><b>مع الكتاب:</b> بتحوّل تحليل الأصناف اللي في الفصل ٥ لقرار واضح لكل صنف عندك.</p>
+</div>
+</article>
+<article class="tool-card">
+<div class="tool-img"><img src="images/bonus-3-ettfa2ek-maa-elzbouna.jpg" width="900" height="985" alt="صورة حقيبة اتفاقك مع الزبونة: ورقة سياسة الطلبات فيها التأكيد والعربون والإلغاء والتوصيل والشكاوى، وموبايل عليه رسايل واتساب مع عميلة" loading="lazy" decoding="async"></div>
+<div class="tool-body">
+<div class="fmt"><span class="num">أداة ٣</span><span>PDF</span><span>Word</span></div>
+<h3>حقيبة «اتفاقك مع الزبونة»</h3>
+<p class="tool-hook">قولي قواعدك قبل الطلب، مش بعده.</p>
+<p class="tool-pain">أغلب المشاكل مع الزبونة بتبدأ من حاجة ما اتقالتش من الأول: العربون، أو الإلغاء، أو التوصيل.</p>
+<ul>
+<li>دليل سياسة من ١٢ بند: التأكيد والعربون والحد الأدنى والإلغاء والاسترداد والتوصيل والشكاوى وغيرهم.</li>
+<li>١٠ مواقف صعبة، زي طلب خصم كبير أو إلغاء بعد شراء الخامات، ولكل موقف ردّ مرن وردّ حازم.</li>
+<li>سياسة مختصرة تبعتيها على الواتساب قبل تأكيد الطلب، ونموذج فاضي تكتبي فيه شروطك.</li>
+</ul>
+<p class="tool-link"><b>مع الكتاب:</b> الكتاب فيه رسايل المواقف العادية، والحقيبة دي للمواقف الحساسة اللي محتاجة حدود واضحة.</p>
+</div>
+</article>
+</div>
+<div class="tools-end">
+<p class="big">مش بس هتعرفي تديري مشروعك صح… هيبقى معاكي الأدوات اللي تعملي بيها ده بنفسك.</p>
+<a class="btn js-buy" href="#buy">اطلبي نسختك الآن</a>
+<p class="micro">التلات أدوات ضمن نسختك، وبيوصلوكي على واتساب مع الكتاب.</p>
+</div>
+</div></section>
+
+<section class="band"><div class="wrap">
+<h2 class="h2">لسه بتبدئي أو مشروعك شغال من سنين؟ الكتاب ده معمول ليكي</h2>
+<div class="grid">
+<div class="card"><span class="tag">مشروعك شغال</span><h3>عندك مشروع أكل بيتي بالفعل</h3><p>وعايزة تفهمي حساباتك، وتنظمي طلباتك، وتعرفي إيه اللي محتاج يتطور.</p></div>
+<div class="card"><span class="tag">الشغل بعشوائية</span><h3>بتستقبلي طلبات لكن لسه بتديري كل حاجة بعشوائية</h3><p>وعايزة تنقلي شغلك من الاعتماد على الذاكرة والتخمين لنظام واضح.</p></div>
+<div class="card"><span class="tag">لسه بتبدئي</span><h3>لسه بتفكري تبدئي مشروعك</h3><p>وعايزة تفهمي أساسيات التكلفة والتسعير والتنظيم قبل ما تتوسعي. وليكي فصل كامل «ابدئي صح.. من الفكرة لقرار البدء» (الفصل التاني)، وفصل «الإطلاق وأول ١٠ عميلات» (الفصل التاسع).</p></div>
+</div>
+<p style="margin:18px 0 0" class="note">الكتاب دليل عملي للتطبيق: الحساب فيه جمع وطرح وضرب وقسمة، والنماذج بتتملي خانة خانة بمثال بالأرقام. مش محتاج منك تكوني متخصصة في المحاسبة أو الإدارة. وهو مش كتاب وصفات. وجوه الفصول مربعات «لو لسه بتبدئي» و«لو مشروعك شغال بالفعل» بتقولك تعملي كل خطوة من مكانك، وفي أول الكتاب قاموس صغير للكلمات اللي هتتكرر.</p>
+</div></section>
+
+<section id="offer"><div class="wrap">
+<div class="offer">
+<h2 class="h2">من أول خطوة في مشروعك لحد حساب أرباحك.. كل اللي محتاجاه عشان تبدأي وتديري مشروع الأكل البيتي بنجاح، في دليل واحد.</h2>
+<p style="margin:0 0 18px;color:var(--muted)">بدل ما تفضلي تجمعي نصايح ومعلومات من هنا وهناك وتحاولي تربطيها ببعض، هتلاقي كل اللي محتاجاه في دليل واحد، بخطوات عملية متسلسلة تبدأ من فهم أرقام مشروعك، وحساب التكلفة والتسعير الصح، مرورًا بتنظيم الطلبات والحفاظ على الجودة، لحد ما تعرفي مكسبك الحقيقي وتحطي خطة واضحة لتطوير مشروعك وزيادة أرباحك.</p>
+<p class="stack-h">هتاخدي:</p>
+<ul class="stack">
+<li><b>كتاب «من مطبخك لمشروع بيكسب»</b><span>PDF، ١١ فصل، ومع كل فصل أداة</span></li>
+<li><b>خطة ٣٠ يوم بمسارين + ١٣ رسالة جاهزة + خريطة الأدوات</b><span>جوه الكتاب</span></li>
+<li><b>أداة ١: شيت «احسبيها صح»</b><span>Excel أو Google Sheets</span></li>
+<li><b>أداة ٢: «منيو بيكسب»</b><span>Excel + PDF للطباعة</span></li>
+<li><b>أداة ٣: حقيبة «اتفاقك مع الزبونة»</b><span>PDF + Word</span></li>
+</ul>
+<div id="buy" class="buy-anchor"></div><div class="price-old js-offer">٣٩٩ جنيه</div>
+<div class="price">١٩٩ جنيه فقط</div>
+<p class="js-offer" style="margin:8px 0 14px;font-size:15px;color:var(--muted)">تخفيض لمدة ٧ أيام من ٣٩٩ جنيه لـ١٩٩ جنيه<span class="js-endtxt"></span>.</p>
+<div class="cd js-cd" hidden><span class="cd-lbl">العرض بينتهي خلال</span><span class="cd-u"><b class="js-d">0</b><small>يوم</small></span><span class="cd-u"><b class="js-h">00</b><small>ساعة</small></span><span class="cd-u"><b class="js-m">00</b><small>دقيقة</small></span><span class="cd-u"><b class="js-s">00</b><small>ثانية</small></span></div>
+<div><a class="btn js-wa" href="https://wa.me/201038183731?text=%D8%A3%D9%87%D9%84%D9%8B%D8%A7%D8%8C%20%D8%A3%D9%86%D8%A7%20%D8%AC%D8%A7%D9%8A%D8%A9%20%D9%85%D9%86%20%D8%B5%D9%81%D8%AD%D8%A9%20%D9%83%D8%AA%D8%A7%D8%A8%20%C2%AB%D9%85%D9%86%20%D9%85%D8%B7%D8%A8%D8%AE%D9%83%20%D9%84%D9%85%D8%B4%D8%B1%D9%88%D8%B9%20%D8%A8%D9%8A%D9%83%D8%B3%D8%A8%C2%BB%20%D9%88%D8%B9%D8%A7%D9%8A%D8%B2%D8%A9%20%D8%A3%D8%B4%D8%AA%D8%B1%D9%8A%20%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9%20%D8%A8%D8%B3%D8%B9%D8%B1%20199%20%D8%AC%D9%86%D9%8A%D9%87%20%E2%9D%A4%EF%B8%8F" target="_blank" rel="noopener" style="width:100%;max-width:460px">اطلبي نسختك الآن</a></div>
+<p class="cta-note">هيفتحلك واتساب برسالة جاهزة، ونبعتلك طريقة الدفع.</p>
+<ol class="steps" style="list-style:none;padding:0">
+<li><b>١.</b> دوسي «اطلبي نسختك الآن»، هتتفتحلك محادثة واتساب معانا وفيها رسالة طلبك مكتوبة. ابعتيها بس.</li>
+<li><b>٢.</b> هنرد عليكي بطريقة الدفع. حوّلي ١٩٩ جنيه بـInstaPay، وابعتي صورة التحويل في نفس المحادثة.</li>
+<li><b>٣.</b> بعد ما نتأكد من التحويل، الكتاب والأدوات بيوصلوكي على نفس المحادثة في أقل من ١٠ دقايق.</li>
+</ol>
+<div class="trust">
+<div><b>دفع InstaPay</b>من موبايلك، من غير فيزا.</div>
+<div><b>دعم بعد الشراء</b>أي سؤال عن الكتاب أو الشيتات على نفس رقم الواتساب.</div>
+</div>
+</div>
+</div></section>
+
+<section class="band"><div class="wrap narrow">
+<h2 class="h2">قبل ما تقرري.. شوفي إجابات أهم الأسئلة</h2>
+<div style="display:grid;gap:10px">
+<details open><summary>هل الكتاب مناسب لو عندي مشروع أكل بيتي بالفعل؟</summary><p>أيوه. الكتاب موجّه لصاحبات مشاريع الأكل البيتي اللي عايزين ينظموا حساباتهم وطلبات العملاء والمشتريات والجودة والربح بطريقة أوضح. وليكي مسار مخصوص في خطة الـ٣٠ يوم.</p></details>
+<details><summary>هل ينفع لو لسه هبدأ مشروع أكل من البيت؟</summary><p>أيوه. فيه فصل كامل «ابدئي صح.. من الفكرة لقرار البدء» (الفصل التاني): أسبوع تسمعي فيه السوق، وحساب عدد الطلبات اللي مطبخك يستحمله، وفلوس البداية، ودفعة تجربة بعربون، وورقة تأسيس بتجمع كل ده في صفحة. وبعده الفصل التاسع لأول ١٠ عميلات، ومسار للمبتدئة في خطة الـ٣٠ يوم.</p></details>
+<details><summary>هل ينفع لنوع الأكل اللي ببيعه؟</summary><p>أيوه. الكتاب بيخاطب أي مشروع أكل بيتي: الوجبات اليومية، والحلويات والتورت، والمخبوزات والمعجنات. وفي الفصل التالت صفحة بتوريكي تحسبي تكلفة كل نوع منهم إزاي.</p></details>
+<details><summary>أنا محتاجة زباين أكتر، مش كتاب.</summary><p>بصراحة: ده مش كتاب إعلانات، ومحدش يقدر يوعدك بعدد زباين. بس فيه الفصل التاسع «الإطلاق وأول ١٠ عميلات»، بخطوات توصّلك لعميلات مش عارفينك من غير ميزانية إعلانات، لو طلباتك واقفة عند دايرتك القريبة. والأهم إن الكتاب بيخلّي كل أوردر بيجيلك يكسّبك فعلًا، لأن طلبات أكتر بسعر غلط معناها خسارة أكبر، مش مكسب أكبر. وفي الفصل العاشر طرق تزوّدي بيها ربحك من عميلاتك الحاليين.</p></details>
+<details><summary>الكلام ده مش موجود على النت ببلاش؟</summary><p>النصايح العامة موجودة. اللي مش موجود: طريقة واحدة مترتبة بالمصري من التكلفة للتسعير للتنظيم، بأمثلة بالأرقام، وشيتات جاهزة بتحسب بأرقامك إنتِ، بدل ما تجمعي من فيديوهات متفرقة.</p></details>
+<details><summary>مش فاضية أقرا كتاب كامل.</summary><p>مش محتاجة تقريه مرة واحدة. كل فصل فيه مشكلة وخطوات وأداة، وتطبّقي فصل فصل. ولو مشروعك شغال تقدري تروحي للتشخيص في الفصل الأول على طول، وخطة الـ٣٠ يوم بتقسّمه عليكي.</p></details>
+<details><summary>هل لازم أكون فاهمة محاسبة أو Excel؟</summary><p>لأ. الحساب في الكتاب جمع وطرح وضرب وقسمة بأمثلة بالأرقام. وفي شيت «احسبيها صح» بتكتبي في الخانات الصفرا بس، والخضرا بتتحسب لوحدها ومقفولة عشان ما تتمسحش. وبيشتغل على Google Sheets من الموبايل.</p></details>
+<details><summary>إزاي هستلم الكتاب وأقراه؟</summary><p>بتحوّلي ١٩٩ جنيه بـInstaPay، والكتاب والأدوات بيوصلوكي على واتساب في أقل من ١٠ دقايق من تأكيد التحويل. الكتاب PDF يتقري على الموبايل أو الكمبيوتر، والنماذج تقدري تطبعيها.</p></details>
+<details><summary>هل الأدوات التلاتة ضمن سعر الـ١٩٩ جنيه؟</summary><p>أيوه. الـ١٩٩ جنيه بتشمل الكتاب والـ٣ أدوات: «احسبيها صح»، و«منيو بيكسب»، و«اتفاقك مع الزبونة».</p></details>
+<details><summary>لو عندي سؤال بعد الشراء؟</summary><p>أي سؤال عن الكتاب أو الشيتات ابعتيه على نفس رقم الواتساب، وهنرد عليكي.</p></details>
+<details><summary>مين بيبيع الكتاب؟</summary><p>البيع والتسليم والدعم كلهم من رقم واحد: واتساب 01038183731.</p></details>
+<details><summary>الكتاب هيضمنلي أكسب؟</summary><p>لأ، ومحدش يقدر يضمن ده بصراحة. اللي بيديهولك إنك تعرفي أرقامك الحقيقية، وتاخدي قرارات السعر والأصناف والتنظيم على أساسها.</p></details>
+</div>
+</div></section>
+
+<section class="final"><div class="wrap narrow">
+<h2 class="h2">كل أوردر بتستقبليه فرصة تكبّري مشروعك.. بس لازم تعرفي إنتِ بتكسبي منه كام!</h2>
+<p class="lead">مش لازم تفضلي تعتمدي على التخمين، أو تحاولي تفتكري كل تفاصيل الشغل في دماغك. ابدئي تفهمي أرقام مشروعك، وتنظمي طلباتك ومشترياتك، وتعرفي إيه اللي محتاج يتغير عشان شغلك يبقى أوضح وأسهل.</p>
+<p style="margin:0 0 20px;font-weight:700">مش مطلوب منك تعملي كل حاجة مرة واحدة. ابدئي بخطوة، وطبّقي أداة ورا أداة.</p>
+<a class="btn btn-y js-buy" href="#buy">اطلبي نسختك الآن</a>
+<p class="micro"><b style="color:#fff;font-size:17px">١٩٩ جنيه</b>، كتاب + ٣ أدوات · دليلك العملي لتنظيم وإدارة مشروع الأكل البيتي</p>
+</div></section>
+</main>
+
+<div class="stick" role="region" aria-label="شراء سريع">
+<span class="st-txt"><b>كتاب + ٣ أدوات بـ١٩٩ جنيه</b><small class="js-cd-mini" hidden></small></span>
+<a class="btn js-buy" href="#buy">اطلبي نسختك</a>
+</div>
+<!--/BODY-->
+
+<script>
+/* ===== عدّل هنا قبل النشر ===== */
+var CONFIG = {
+  whatsapp: "201038183731",   // رقم واتساب بيزنس بالصيغة الدولية من غير +
+  message: "أهلًا، أنا جاية من صفحة كتاب «من مطبخك لمشروع بيكسب» وعايزة أشتري النسخة بسعر 199 جنيه ❤️",
+  launchDate: "",             // يوم رفع الصفحة بالشكل 2026-12-20 ← العرض والعداد بيخلصوا بعده بـ٧ أيام بالظبط (نفس التاريخ لكل الزوار)
+  pixelId: "1015727197795889"  // Meta Pixel: digital_prod_kitchen_business (الكود في <head>)
+};
+/* ============================= */
+(function(){
+  var link = "https://wa.me/" + CONFIG.whatsapp + (CONFIG.message ? "?text=" + encodeURIComponent(CONFIG.message) : "");
+  var buys = document.querySelectorAll('.js-wa');      // زرار الشراء الوحيد (في صندوق العرض) بيفتح واتساب
+  buys.forEach(function(a){ a.href = link; a.target = "_blank"; a.rel = "noopener"; });
+  /* باقي الأزرار (.js-buy) بتنزل للسعر وزرار الشراء (#buy) */
+  // Meta Pixel: الكود الأساسي في <head> (PageView). هنا بنسجّل Contact لما الزبونة تدوس زرار الشراء اللي بيفتح واتساب
+  buys.forEach(function(a){ a.addEventListener('click', function(){ if (window.fbq) fbq('track', 'Contact'); }); });
+  var cds = document.querySelectorAll('.js-cd'), mini = document.querySelector('.js-cd-mini');
+  if (!CONFIG.launchDate) return;               // من غير تاريخ إطلاق: مفيش عداد ولا تاريخ نهاية
+  var end = Date.parse(CONFIG.launchDate + "T00:00:00+02:00") + 7*864e5;
+  if (isNaN(end)) return;
+  var last = new Date(end - 1).toLocaleDateString('ar-EG', {weekday:'long', day:'numeric', month:'long', timeZone:'Africa/Cairo'});
+  document.querySelectorAll('.js-endtxt').forEach(function(e){ e.textContent = "، آخر يوم " + last; });
+  function pad(n){ return (n<10?"0":"") + n; }
+  function ar(t){ return String(t).replace(/[0-9]/g, function(d){ return "٠١٢٣٤٥٦٧٨٩"[d]; }); }
+  function tick(){
+    var left = end - Date.now();
+    if (left <= 0) {                             // العرض خلص فعلًا: نشيل العداد وكلام التخفيض
+      cds.forEach(function(c){ c.hidden = true; }); if (mini) mini.hidden = true;
+      document.querySelectorAll('.js-offer').forEach(function(e){ e.style.display = "none"; });
+      return clearInterval(timer);
+    }
+    var d = Math.floor(left/864e5), h = Math.floor(left/36e5)%24, m = Math.floor(left/6e4)%60, s = Math.floor(left/1e3)%60;
+    cds.forEach(function(c){ c.hidden = false;
+      c.querySelector('.js-d').textContent = ar(d); c.querySelector('.js-h').textContent = ar(pad(h));
+      c.querySelector('.js-m').textContent = ar(pad(m)); c.querySelector('.js-s').textContent = ar(pad(s)); });
+    if (mini) { mini.hidden = false; mini.textContent = "العرض بينتهي خلال " + ar(d) + " يوم " + ar(pad(h)) + ":" + ar(pad(m)) + ":" + ar(pad(s)); }
+  }
+  var timer = setInterval(tick, 1000); tick();
+})();
+</script>
+</body>
+</html>
